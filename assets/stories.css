@@ -1,0 +1,111 @@
+/* Container for all stories */
+.story-slider {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding: 10px;
+}
+
+/* Individual story item */
+.story-item {
+  flex: 0 0 auto;
+  width: 80px;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Outer ring like Instagram (colored border) */
+.story-thumbnail {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto;
+  border-radius: 50%;
+  padding: 3px;
+  background: conic-gradient(
+    from 0deg,
+    #f09433, #e6683c, #dc2743, #cc2366, #bc7518
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Inner image */
+.story-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.story-title {
+  margin-top: 4px;
+  text-align: center;
+}
+
+.story-title h3 {
+  font-size: 12px;      
+  font-weight: normal;  
+  margin: 0;
+  color: #333;        
+  line-height: 1.2;
+}
+
+/* Modal background */
+#story-modal {
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Modal content box */
+.story-modal-content {
+  position: relative;
+  background: #000;
+  padding: 10px;
+  border-radius: 8px;
+  width: 40%;
+  height: 80%;
+  box-sizing: border-box;
+}
+
+/* Close button */
+.story-modal-close {
+  position: absolute;
+  top: 40px;
+  right: 15px;
+  color: #fff;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+/* Modal image */
+#story-modal-image {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+/* 
+
+#story-modal-text {
+  margin-top: 10px;
+  color: #eee;
+  text-align: center;
+} */
+#story-modal-text {
+  margin-top: 10px;
+  color: #eee;
+  font-size: 14px;
+  text-align: center;
+  line-height: 1.4;
+}
